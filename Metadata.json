@@ -1,0 +1,15 @@
+﻿{
+  "productName": "Sovereign Nebula Engine",
+  "version": "1.46.0",
+  "author": "Rahat",
+  "category": "UI/UX Components",
+  "tags": ["glassmorphism", "nebula", "interactive", "landing-page", "luxury"],
+  "price": 99.00,
+  "currency": "USD",
+  "features": [
+    "One-click branding via config.js",
+    "Aurora-Glow kinetic physics",
+    "Interactive Iris Reveal",
+    "60FPS CSS Performance"
+  ]
+}
